@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Results Management System</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="app">
+    <aside class="sidebar">
+        <h2>EduResults</h2>
+        <p class="school">School Management</p>
+
+        <nav>
+            <a class="active" href="/">Dashboard</a>
+            <a href="#">Students</a>
+            <a href="#">Subjects</a>
+            <a href="#">Enter Marks</a>
+            <a href="#">Results</a>
+            <a href="#">Reports</a>
+        </nav>
+
+        <p class="sidebar-footer">School Administration</p>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome to the Student Results Management System.</p>
+            </div>
+            <button id="dateButton">School Results</button>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <p>Total Students</p>
+                <h2 id="studentCount">120</h2>
+                <span>Registered learners</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Subjects</p>
+                <h2>6</h2>
+                <span>Available subjects</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Class Average</p>
+                <h2>68.5%</h2>
+                <span>Overall performance</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Pass Rate</p>
+                <h2>82%</h2>
+                <span>Students passing</span>
+            </div>
+        </section>
+
+        <section class="table-section">
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Student Results</h2>
+                    <p>A preview of student academic performance</p>
+                </div>
+                <button id="addStudentButton">+ Add Student</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Admission No.</th>
+                        <th>Student Name</th>
+                        <th>Class</th>
+                        <th>Average</th>
+                        <th>Grade</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>STU001</td>
+                        <td>Amina Nakato</td>
+                        <td>Senior Four</td>
+                        <td>85.5%</td>
+                        <td><span class="grade">A</span></td>
+                    </tr>
+                    <tr>
+                        <td>STU002</td>
+                        <td>Peter Okello</td>
+                        <td>Senior Four</td>
+                        <td>72.0%</td>
+                        <td><span class="grade">B</span></td>
+                    </tr>
+                    <tr>
+                        <td>STU003</td>
+                        <td>Grace Namusoke</td>
+                        <td>Senior Three</td>
+                        <td>58.5%</td>
+                        <td><span class="grade">D</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+
+        <section class="table-section">
+            <h2>Module 1 Java Demonstrations</h2>
+
+            <p>Student: <strong th:text="${cleanStudentName}"></strong></p>
+
+            <p>Admission Prefix:
+                <strong th:text="${admissionPrefix}"></strong>
+            </p>
+
+            <p>Class Grade:
+                <strong th:text="${classGrade}"></strong>
+            </p>
+
+            <p>Performance Remark:
+                <strong th:text="${performanceRemark}"></strong>
+            </p>
+
+            <p>Subjects Passed:
+                <strong th:text="${subjectsPassed}"></strong>
+            </p>
+
+            <p>Calculated Subject Average:
+                <strong th:text="${calculatedAverage}"></strong>
+            </p>
+
+            <p>Subject Names:
+                <strong th:text="${subjectList}"></strong>
+            </p>
+
+            <p>Registered Sample Students:
+                <strong th:text="${recentStudentDisplay}"></strong>
+            </p>
+
+            <p>Student Exists:
+                <strong th:text="${studentExists}"></strong>
+            </p>
+        </section>
+
+
+        <footer>
+            School Student Results Management System &copy; 2026
+        </footer>
+    </main>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>
