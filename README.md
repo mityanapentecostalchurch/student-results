@@ -4,7 +4,7 @@
 
 EduResults is a web-based School Student Results Management System developed using Java and Spring Boot.
 
-The project is being developed as a practical learning application for **ICT 3103 – Object-Oriented Programming (Java)** at Uganda Martyrs University.
+The project is being developed as a practical learning application for **ICT 3103 – Object-Oriented Programming (Java)** at UNITE, Kaliro campus
 
 It provides a continuous practical environment for learning Java programming concepts while progressively building a school results management application.
 
