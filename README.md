@@ -122,9 +122,5 @@ The project follows a progressive development approach:
 
 The same application is maintained and improved throughout the course.
 
-## 8. Academic Context
 
-**Course:** ICT 3103 – Object-Oriented Programming (Java)  
-**Institution:** Uganda Martyrs University  
-**Application:** EduResults – School Student Results Management System
 
